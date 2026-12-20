@@ -1,0 +1,243 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>QUAD AI School of Technology &amp; Management</title>
+
+    <style>
+
+        /* Basic Settings */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f3f0e9;
+        }
+
+        /* Navigation Bar */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 6%;
+            background-color: #080808;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        /* College Logo */
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .logo img {
+            width: 65px;
+            height: 65px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid #f5c928;
+        }
+
+        .logo-text h2 {
+            color: #ffffff;
+            font-size: 21px;
+            letter-spacing: 2px;
+        }
+
+        .logo-text p {
+            color: #f5c928;
+            font-size: 10px;
+            letter-spacing: 1px;
+            margin-top: 5px;
+        }
+
+        /* Navigation Links */
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 35px;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: bold;
+            position: relative;
+            transition: 0.3s;
+        }
+
+        /* Hover Effect */
+        .nav-links a::after {
+            content: "";
+            position: absolute;
+            width: 0;
+            height: 2px;
+            background-color: #f5c928;
+            left: 0;
+            bottom: -7px;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #f5c928;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        /* Login Button */
+        .login-btn {
+            background-color: #f5c928;
+            color: #080808;
+            border: 2px solid #f5c928;
+            padding: 11px 25px;
+            border-radius: 6px;
+            font-size: 14px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .login-btn:hover {
+            background-color: transparent;
+            color: #f5c928;
+        }
+
+        /* Welcome Section */
+        .hero {
+            min-height: 450px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .hero h4 {
+            color: #a17b3e;
+            letter-spacing: 3px;
+            margin-bottom: 15px;
+        }
+
+        .hero h1 {
+            color: #101d35;
+            font-size: 45px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            color: #666666;
+            font-size: 17px;
+            line-height: 1.7;
+        }
+
+        .hero span {
+            color: #b18a37;
+        }
+
+        /* Mobile Responsive Design */
+        @media (max-width: 768px) {
+
+            .navbar {
+                flex-direction: column;
+                gap: 20px;
+                padding: 20px;
+            }
+
+            .nav-links {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 20px;
+            }
+
+            .logo-text h2 {
+                font-size: 18px;
+            }
+
+            .hero h1 {
+                font-size: 30px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+
+        <!-- Official College Logo -->
+        <div class="logo">
+
+            <img src="quad-ai-logo.webp"
+                 alt="QUAD AI official institute logo">
+
+            <div class="logo-text">
+
+                <h2>QUAD AI</h2>
+
+                <p>SCHOOL OF TECHNOLOGY</p>
+
+                <p>&amp; MANAGEMENT</p>
+
+            </div>
+
+        </div>
+
+        <!-- Navigation Links -->
+        <nav class="nav-links">
+
+            <a href="#">Home</a>
+
+            <a href="#">About</a>
+
+            <a href="#">Courses</a>
+
+            <a href="#">Contact</a>
+
+        </nav>
+
+        <!-- Login Button -->
+        <button class="login-btn">
+            LOGIN ↗
+        </button>
+
+    </header>
+
+
+    <!-- Welcome Section -->
+    <section class="hero">
+
+        <h4>WELCOME TO QUAD AI</h4>
+
+        <h1>
+            Shape Your Future.<br>
+            Build Your Dreams.
+        </h1>
+
+        <p>
+            Discover knowledge, innovation and endless opportunities.
+            <br>
+            Your journey towards success starts here.
+        </p>
+
+    </section>
+
+</body>
+
+</html>
